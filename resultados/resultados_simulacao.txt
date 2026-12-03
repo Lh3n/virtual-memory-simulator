@@ -1,0 +1,512 @@
+=== fifo | compilador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 15609
+Numero de Paginas Escritas: 3425
+=== fifo | compilador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 6673
+Numero de Paginas Escritas: 1747
+=== fifo | compilador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 26928
+Numero de Paginas Escritas: 5404
+=== fifo | compilador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 11951
+Numero de Paginas Escritas: 2979
+=== lru | compilador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 10425
+Numero de Paginas Escritas: 2173
+=== lru | compilador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 4391
+Numero de Paginas Escritas: 955
+=== lru | compilador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 21091
+Numero de Paginas Escritas: 3839
+=== lru | compilador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 7632
+Numero de Paginas Escritas: 1756
+=== nru | compilador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 38151
+Numero de Paginas Escritas: 2270
+=== nru | compilador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 22553
+Numero de Paginas Escritas: 239
+=== nru | compilador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 38774
+Numero de Paginas Escritas: 3335
+=== nru | compilador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 32583
+Numero de Paginas Escritas: 1683
+=== otimo | compilador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 17058
+Numero de Paginas Escritas: 2601
+=== otimo | compilador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 8203
+Numero de Paginas Escritas: 1200
+=== otimo | compilador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 22757
+Numero de Paginas Escritas: 3348
+=== otimo | compilador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compilador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 12832
+Numero de Paginas Escritas: 1992
+=== fifo | compressor.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== fifo | compressor.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== fifo | compressor.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== fifo | compressor.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== lru | compressor.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== lru | compressor.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== lru | compressor.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== lru | compressor.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== nru | compressor.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== nru | compressor.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== nru | compressor.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== nru | compressor.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== otimo | compressor.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== otimo | compressor.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 317
+Numero de Paginas Escritas: 0
+=== otimo | compressor.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== otimo | compressor.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: compressor.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 255
+Numero de Paginas Escritas: 0
+=== fifo | matriz.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 4850
+Numero de Paginas Escritas: 1624
+=== fifo | matriz.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 3264
+Numero de Paginas Escritas: 969
+=== fifo | matriz.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 6672
+Numero de Paginas Escritas: 2281
+=== fifo | matriz.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 3840
+Numero de Paginas Escritas: 1359
+=== lru | matriz.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 3632
+Numero de Paginas Escritas: 1159
+=== lru | matriz.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 2803
+Numero de Paginas Escritas: 789
+=== lru | matriz.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 4745
+Numero de Paginas Escritas: 1623
+=== lru | matriz.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 2950
+Numero de Paginas Escritas: 985
+=== nru | matriz.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 13840
+Numero de Paginas Escritas: 1266
+=== nru | matriz.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 9154
+Numero de Paginas Escritas: 277
+=== nru | matriz.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 14747
+Numero de Paginas Escritas: 1629
+=== nru | matriz.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 12194
+Numero de Paginas Escritas: 1081
+=== otimo | matriz.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 8415
+Numero de Paginas Escritas: 2790
+=== otimo | matriz.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 6097
+Numero de Paginas Escritas: 1835
+=== otimo | matriz.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 9528
+Numero de Paginas Escritas: 3143
+=== otimo | matriz.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: matriz.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 6811
+Numero de Paginas Escritas: 2223
+=== fifo | simulador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 8089
+Numero de Paginas Escritas: 3353
+=== fifo | simulador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 5492
+Numero de Paginas Escritas: 2368
+=== fifo | simulador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 11884
+Numero de Paginas Escritas: 4655
+=== fifo | simulador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: FIFO
+Numero de Faltas de Paginas: 6293
+Numero de Paginas Escritas: 2829
+=== lru | simulador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 5823
+Numero de Paginas Escritas: 2444
+=== lru | simulador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 4468
+Numero de Paginas Escritas: 1846
+=== lru | simulador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 8556
+Numero de Paginas Escritas: 3395
+=== lru | simulador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: LRU
+Numero de Faltas de Paginas: 4732
+Numero de Paginas Escritas: 2094
+=== nru | simulador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 24182
+Numero de Paginas Escritas: 4374
+=== nru | simulador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 18214
+Numero de Paginas Escritas: 2164
+=== nru | simulador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 22708
+Numero de Paginas Escritas: 4609
+=== nru | simulador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: NRU
+Numero de Faltas de Paginas: 20945
+Numero de Paginas Escritas: 3944
+=== otimo | simulador.log | pag=4KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 13765
+Numero de Paginas Escritas: 4584
+=== otimo | simulador.log | pag=4KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 4 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 10264
+Numero de Paginas Escritas: 3349
+=== otimo | simulador.log | pag=8KB | mem=2MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 2 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 13362
+Numero de Paginas Escritas: 4753
+=== otimo | simulador.log | pag=8KB | mem=4MB ===
+Executando o simulador...
+Arquivo de entrada: simulador.log
+Tamanho da memoria fisica: 4 MB
+Tamanho das paginas: 8 KB
+Algoritmo de substituicao: Otimo
+Numero de Faltas de Paginas: 11327
+Numero de Paginas Escritas: 3832
